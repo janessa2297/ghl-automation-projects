@@ -1,137 +1,99 @@
-# Project 01 — Lumiere Beauty Clinic Automation
+---
 
-## Project Overview
+## Implementation and Demo Screenshots
 
-An end-to-end customer inquiry and appointment booking automation system built using GoHighLevel for a simulated aesthetic and beauty clinic.
+### 1. Facebook Inquiry Automation
 
-The project focuses on improving customer engagement, reducing repetitive administrative tasks, and simplifying the appointment booking process.
+Automated customer inquiries with interactive menu
+navigation, service information, appointment booking,
+and human assistance.
 
-## Business Background
-
-Lumiere Beauty Clinic is a fictional aesthetic and beauty clinic that receives customer inquiries through Facebook Messenger.
-
-The simulated business relies on manual customer communication, appointment scheduling, and staff coordination.
-
-## Business Challenges
-
-- Delayed responses to customer inquiries
-- Repetitive questions about services and pricing
-- Missed inquiries outside business hours
-- Manual appointment scheduling
-- Limited visibility into customer conversations
-- Forgotten appointment reminders
-- Difficulty managing customer requests that require human assistance
-
-## Proposed Solution
-
-A centralized automation system using GoHighLevel that connects Facebook Messenger, CRM contact management, workflow automation, and online appointment scheduling.
-
-## Tools and Technologies
-
-| Tool | Purpose |
-|---|---|
-| GoHighLevel | CRM and workflow automation |
-| Facebook Messenger | Customer communication |
-| LeadConnector | Integration and appointment booking |
-| GHL Calendar | Appointment scheduling |
-| GHL Email Service | Confirmation and reminder notifications |
-
-## Core Features
-
-### 1. Automated Customer Inquiry
-
-- Automated welcome messages
-- Interactive quick-reply menu
-- Services and pricing information
-- Clinic information
-- Appointment booking links
+![Facebook Inquiry Workflow](screenshots/01-facebook-inquiry-workflow.png)
 
 ### 2. Conversation Recovery
 
-- Menu keyword detection
-- Workflow restart mechanism
-- Recovery from interrupted conversations
-- Prevention of conflicting workflow executions
+Allows customers to restart the automated conversation
+using the menu keyword.
 
-### 3. Human Handoff
+![Conversation Recovery](screenshots/02-conversation-recovery-workflow.png)
 
-- Human assistance tagging
-- Automatic staff assignment
-- Internal staff notifications
-- Automated handoff acknowledgment
-- Prevention of automated replies during human assistance
+### 3. Human Handoff Resolution
 
-### 4. Human Handoff Resolution
+Restores automated customer interactions after
+staff resolves the assistance request.
 
-- Staff-initiated resolution
-- Removal from the previous inquiry workflow
-- Assistance tag removal
-- Restoration of automated customer interactions
+![Human Handoff Resolution](screenshots/03-human-handoff-resolution.png)
 
-### 5. Appointment Management
+### 4. Customer Experience
 
-- Online consultation booking
-- Calendar availability configuration
-- Appointment confirmation emails
-- 24-hour and 2-hour reminder configuration
+#### Automated Welcome Menu
 
-## Workflow Architecture
-
-| Workflow | Name | Purpose |
-|---|---|---|
-| WF-001 | Facebook Inquiry Automation | Handles customer inquiries and navigation |
-| WF-002 | Facebook Conversation Recovery | Restarts interrupted conversations |
-| WF-003 | Human Handoff Resolution | Restores automation after staff assistance |
-
-## Quality Assurance
-
-The implementation was tested using realistic customer scenarios, including positive and negative test cases.
-
-Key issues investigated and resolved:
-
-- Duplicate welcome messages caused by overlapping workflow triggers
-- Active workflow enrollment preventing automation restart
-- Contact matching between Messenger and calendar bookings using matching contact details
-- Email notification configuration and delivery issues
-
-## Testing Results
-
-| Test Scenario | Status |
+| Menu Options | Additional Options |
 |---|---|
-| Automated welcome message | Passed |
-| Interactive menu navigation | Passed |
-| Conversation recovery | Passed |
-| Duplicate message prevention | Passed |
-| Human handoff | Passed |
-| Staff notification | Passed |
-| Automation restoration | Passed |
-| Online appointment booking | Passed |
-| Booking confirmation email delivery | Passed |
-| Reminder test email delivery | Passed |
-| Scheduled reminder timing | Pending validation |
+| ![Welcome Menu](screenshots/04a-messenger-welcome-menu.png) | ![Menu Options](screenshots/04b-messenger-menu-options.png) |
 
-## Expected Business Benefits
+#### Services and Appointment Booking
 
-- Faster customer inquiry responses
-- Reduced repetitive administrative tasks
-- Improved customer booking experience
-- Better coordination between automation and staff
-- Reduced risk of missed appointments
-- Centralized customer communication
+| Services and Pricing | Booking Response |
+|---|---|
+| ![Services](screenshots/05-services-and-pricing.png) | ![Booking Response](screenshots/06-appointment-booking-response.png) |
 
-These are intended business benefits and have not been measured in a live client environment.
+### 5. Human Handoff and CRM Management
 
-## Known Limitations
+#### Customer Handoff Response
 
-- Scheduled reminder timing requires further validation.
-- Email inbox deliverability requires improvement.
-- Automatic contact matching for new Messenger leads requires further refinement.
-- Cancellation and rescheduling notifications are outside the current project scope.
+<img src="screenshots/07-human-handoff-response.png" width="300" alt="Human Handoff Response">
 
-## Project Status
+#### CRM Staff Assignment
 
-Core implementation completed and functionally tested for demonstration purposes.
+![CRM Staff Assignment](screenshots/08-crm-staff-assignment.png)
 
-## Disclaimer
+#### Internal Staff Notification
 
-This project is a simulated business implementation developed for professional portfolio and educational purposes. It does not represent an actual client engagement or live clinical service.
+![Staff Notification](screenshots/09-staff-notification.png)
+
+#### Successful Resolution Execution
+
+![Resolution Logs](screenshots/10-handoff-resolution-logs.png)
+
+#### Automation Restored
+
+<img src="screenshots/11-automation-restored.png" width="300" alt="Automation Restored">
+
+### 6. Appointment Management
+
+#### Customer Booking Page
+
+![Booking Page](screenshots/12-appointment-booking-page.png)
+
+#### Appointment Calendar Record
+
+![Calendar Appointment](screenshots/13-calendar-appointment.png)
+
+### 7. Email Notifications
+
+#### Appointment Confirmation
+
+![Confirmation Email](screenshots/14-appointment-confirmation-email.png)
+
+#### Appointment Reminder Configuration
+
+![Reminder Configuration](screenshots/15-reminder-configuration.png)
+
+#### Reminder Test Email
+
+![Reminder Test Email](screenshots/16-reminder-test-email.png)
+
+---
+
+## Project Documentation
+
+- [Business Requirements](business-requirements.md)
+- [Workflow Architecture](workflow-architecture.md)
+- [Functional Testing and Validation](testing-documentation.md)
+- [Implementation Screenshots](screenshots/)
+
+---
+
+*This project is a simulated business implementation
+created for professional portfolio demonstration.*
